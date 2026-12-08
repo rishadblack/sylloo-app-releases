@@ -6,14 +6,14 @@
         },
         "release": {
             "android": {
-                "version": "1.0.5",
-                "url": "https://github.com/rishadblack/sylloo-app-releases/releases/download/v1.0.5/sylloo-app.apk",
-                "sha256": "ca983262b00584dc45b0ddedc0616660fdca0ab1c995ace27a110fa9de6f2e19"
+                "version": "1.0.6",
+                "url": "https://github.com/rishadblack/sylloo-app-releases/releases/download/v1.0.6/sylloo-app.apk",
+                "sha256": "2e8dab40df82d78457d7aca07e1b90c91e371dea88d6a38382ae37ff538e5c67"
             },
-            "latest_version": "1.0.5"
+            "latest_version": "1.0.6"
         },
-        "serial": 4,
-        "issued_at": "2026-12-08T09:07:12Z"
+        "serial": 5,
+        "issued_at": "2026-12-08T11:39:16Z"
     },
-    "signature": "tRkGqZOom2Rzp889rCwnbf5A6vrWuKnCDHWHTYwVMxEsrUzJ135O8qDDuXD41kllI7jyeTyK6gdJh+6AtcksBA=="
+    "signature": "I0QzDdag4IkEi5T9MkjRwegGnZ+dzpIyDdSF7+QLuukDuqlCj/Tvy/m8UvER8qT1Hi4L+wQvbeR6M0j6uHCODg=="
 }
