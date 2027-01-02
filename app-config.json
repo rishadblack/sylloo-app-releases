@@ -4,11 +4,11 @@
         "erp": {
             "base_url": "https://sylloo.app"
         },
-        "serial": 9,
-        "issued_at": "2026-12-26T20:11:24Z",
+        "serial": 10,
+        "issued_at": "2027-01-02T15:07:02Z",
         "release": {
-            "latest_version": "1.0.8"
+            "latest_version": "1.0.10"
         }
     },
-    "signature": "xc4dPznN+LUgHa7MSSe9wK+cRKERvbis5CXCLGaYJW8eAnrcQznMM9kG/tERXR+ku3rq09k3NLijlL4du3JrAg=="
+    "signature": "gGUeoqkMeXGpAlNpk4QLCxMW3W0xBFSWNzz58NffXlYO4BX0pArG0bAISmqlg2UqDF8i3Vds/uQYSqb3vtnVCg=="
 }
